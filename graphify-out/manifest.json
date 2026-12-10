@@ -1,0 +1,56 @@
+{
+  "README.md": {
+    "mtime": 1796781059.4799814,
+    "seen": 1796860454.1153097,
+    "ast_hash": "fb759b622b55184f893d810f7af2952b",
+    "semantic_hash": "fb759b622b55184f893d810f7af2952b"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/README.md": {
+    "mtime": 1796781059.566468,
+    "seen": 1796860454.115317,
+    "ast_hash": "551b3133dc04bd17004a824af259a603",
+    "semantic_hash": "551b3133dc04bd17004a824af259a603"
+  },
+  "entregas/entrega-2-seguridad-web/README.md": {
+    "mtime": 1796781059.7107015,
+    "seen": 1796860454.115321,
+    "ast_hash": "cb227eddcf320de22b8ef616014beeb3",
+    "semantic_hash": "cb227eddcf320de22b8ef616014beeb3"
+  },
+  "entregas/entrega-3-seguridad-bases-de-datos/README.md": {
+    "mtime": 1796781059.84887,
+    "seen": 1796860454.1153228,
+    "ast_hash": "deb2f80801d32e3410f60e56a0c6f200",
+    "semantic_hash": "deb2f80801d32e3410f60e56a0c6f200"
+  },
+  "entregas/entrega-4-redes-y-propuesta-final/README.md": {
+    "mtime": 1796781059.9954746,
+    "seen": 1796860454.115325,
+    "ast_hash": "9a52cd417f249db9edbf1907ac493540",
+    "semantic_hash": "9a52cd417f249db9edbf1907ac493540"
+  },
+  "guia/Guia_Practicas_01_Seguridad_Informatica.pdf": {
+    "mtime": 1796780627.4580865,
+    "seen": 1796860454.1153264,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
+    "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  },
+  "GEMINI.md": {
+    "mtime": 1796861218.858467,
+    "seen": 1796863710.7617285,
+    "ast_hash": "ba2381528fd45f3ffc78b1b50a1524de",
+    "semantic_hash": "ba2381528fd45f3ffc78b1b50a1524de"
+  },
+  "entregas/README.md": {
+    "mtime": 1796863665.22749,
+    "seen": 1796863710.7617393,
+    "ast_hash": "77f5c6d6d63da3ce14d59ac4b7aff981",
+    "semantic_hash": "77f5c6d6d63da3ce14d59ac4b7aff981"
+  },
+  "guia/INSTRUCCIONES_BASE_ESTUDIANTES.md": {
+    "mtime": 1796863665.18921,
+    "seen": 1796863710.7617502,
+    "ast_hash": "412831da27ed3f95c3ad9a0ff2a22d43",
+    "semantic_hash": "412831da27ed3f95c3ad9a0ff2a22d43"
+  }
+}
